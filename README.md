@@ -1,9 +1,9 @@
 # GermaMove
 
-Explore the city of Lindquellau, work, and practise driving. Current version: **22.0**
+Explore the city of Lindquellau, work, and practise driving. Current version: **23.0**
 
 - **Play in the browser:** https://move.germalingo.com
-- **Download for Windows 10/11 (64-bit):** [GermaMove-22.0-Windows.zip](https://github.com/AbdullahAlAsek/GermaMove/raw/main/download/GermaMove-22.0-Windows.zip) (75 MB)
+- **Download for Windows 10/11 (64-bit):** [GermaMove-23.0-Windows.zip](https://github.com/AbdullahAlAsek/GermaMove/raw/main/download/GermaMove-23.0-Windows.zip) (75 MB)
 
 To play on Windows, extract the whole ZIP and double-click `GermaMove.exe`. Edge or Chrome is required.
 
